@@ -1,0 +1,34 @@
+# Local tooling / agent files - never public (T1202-HOMEPAGE-OPS-SECURITY)
+CLAUDE.md
+.mcp.json
+.mcp.json*
+_round/
+.claude/
+.serena/
+.appbuild/
+OPS.md
+SECURITY_STRATEGY.md
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+id_rsa*
+*secret*
+*credential*
+# Backups / scratch
+*.bak
+*.bak-*
+*.bak.*
+*~
+*.swp
+*.orig
+# OS / build
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+# Drafts live in keunsaem-preview, not the public live repo (master 12/02)
+_draft/
