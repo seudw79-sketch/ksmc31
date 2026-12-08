@@ -278,6 +278,14 @@ gtag('js',new Date());gtag('config','G-HBE29Z8PJJ');gtag('config','AW-1848710362
 <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<style>/* T1208-KSMC-VISITS footer visitor counter (draft r2) */
+.ft{padding:28px 20px 40px}
+.vc{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 22px;max-width:34em;margin:0 auto 20px;padding:0 0 20px;border-bottom:1px solid var(--line);font-size:14px;color:var(--dark)}
+.vc b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;margin-left:6px}
+.ft-row{display:block}
+.ft-row+.ft-row{margin-top:4px}
+.ft-sep{margin:0 6px}
+</style>
 </head>
 <body>
 <div class="sentinel" id="top-sentinel"></div>
@@ -375,7 +383,14 @@ gtag('js',new Date());gtag('config','G-HBE29Z8PJJ');gtag('config','AW-1848710362
     <a class="btn" href="https://map.kakao.com/link/search/경기%20광명시%20기아로%2023" target="_blank" rel="noopener">오시는 길 ↗</a></div>
 </div></section>
 </main>
-<footer class="ft"><span>© 2026 큰샘감리교회</span> · <span>고유번호 140-82-77161</span> · <a href="mailto:office@ksmc31.kr">office@ksmc31.kr</a> · <a href="https://www.youtube.com/channel/UC6kFMamsryfHU6mB61vtttw" target="_blank" rel="noopener" title="큰샘감리교회 유튜브">큰샘감리교회 유튜브</a></footer>
+<footer class="ft"><div class="vc" id="vc" role="group" data-src="visits.json" hidden aria-label="방문 수">
+<span>오늘 방문<b id="vc-today">-</b></span><span>누적 방문<b id="vc-total">-</b></span></div>
+<script>(function(){var el=document.getElementById('vc');if(!el||!window.fetch)return;
+fetch(el.getAttribute('data-src'),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+if(typeof d.today!=='number'||typeof d.total!=='number')return;var f=function(n){return n.toLocaleString('ko-KR')};
+document.getElementById('vc-today').textContent=f(d.today);document.getElementById('vc-total').textContent=f(d.total);
+el.hidden=false}).catch(function(){})})();</script>
+<span class="ft-row"><span>© 2026 큰샘감리교회</span> · <span>고유번호 140-82-77161</span></span><span class="ft-row"><a href="mailto:office@ksmc31.kr">office@ksmc31.kr</a><span class="ft-sep" aria-hidden="true">·</span><a href="https://www.youtube.com/channel/UC6kFMamsryfHU6mB61vtttw" target="_blank" rel="noopener" title="큰샘감리교회 유튜브">큰샘감리교회 유튜브</a></span></footer>
 <script>
 // A3 — 라이브러리 0 · IntersectionObserver 하나: ①구역 등장(1회) ②헤더 카드 스크롤 반응(센티널 이탈) · reduced-motion 이면 아무것도 안 함
 (function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.classList.add('js');
